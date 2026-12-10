@@ -11,7 +11,7 @@ The local input contains 9,800 transaction rows and 1,861 distinct product IDs a
 | Training | January 1, 2015 to November 30, 2018 |
 | Holdout | December 1–31, 2018 |
 
-The pipeline compares two moving-average methods (MA30 and MAR30), Holt, Holt–Winters, XGBoost, and Chronos-2. It consolidates predictions and error metrics into Delta tables for analysis in Jupyter and optional export to PostgreSQL. The [academic report](docs/AMOD%205410%20Project%20Report.docx) discusses the model comparisons and includes dashboard examples.
+The pipeline compares two moving-average methods (MA30 and MAR30), Holt, Holt–Winters, XGBoost, and Chronos-2. It consolidates predictions and error metrics into Delta tables for analysis in Jupyter and optional export to PostgreSQL. The [academic report](docs/distributed-demand-forecasting-report.md) discusses the model comparisons and includes dashboard examples.
 
 ## Project layout
 
