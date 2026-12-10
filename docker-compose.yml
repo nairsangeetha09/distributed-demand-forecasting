@@ -1,0 +1,17 @@
+#export DOCKER_HOST=unix:///var/run/docker.sock
+
+services:
+  postgres:
+    image: postgres:15
+    container_name: hive-postgres
+    environment:
+      POSTGRES_DB: metastore
+      POSTGRES_USER: hive
+      POSTGRES_PASSWORD: hive
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    #restart: unless-stopped  
+volumes:
+  pgdata:
