@@ -1,6 +1,6 @@
 # Distributed Demand Forecasting with PySpark and Delta Lake
 
-Independent academic project for AMOD 5410. I built a PySpark and Delta Lake pipeline to forecast daily retail sales across 17 product category–subcategory groups and compare six forecasting methods on a 31-day holdout.
+I built a PySpark and Delta Lake pipeline to forecast daily retail sales across 17 product category–subcategory groups and compare six forecasting methods on a 31-day holdout.
 
 ## Data and evaluation
 
